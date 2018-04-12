@@ -7,7 +7,7 @@ A genesis block is created by completing the following;
   "height": 1,
   "timestamp": `int(time.time() * 10000000)`,
   "address": "genesis",
-  "recipient": `<address>recipient</address>,
+  "recipient": `recipient`,
   "amount": 100000000,
   "openfield": "genesis"
 }
