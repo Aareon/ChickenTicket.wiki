@@ -18,6 +18,7 @@ _(See below for field descriptions)_
 * Creating a signature from the signing key and the hashed transaction
 * Encoding the signature with Base64
 * Creating a "Chicken" hash by with a string-tuple of the timestamp and transaction, ex;
+```
 tx_hash = chicken_hash(str(timestamp) + str(json.dumps(transaction), sort_keys=True))
 ```
 * TBD
