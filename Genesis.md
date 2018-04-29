@@ -13,15 +13,13 @@ A genesis block is created by completing the following;
 }
 ```
 _(See below for field descriptions)_
-* Hashing the transaction JSON string with SHA256
+* Hashing the transaction JSON string with "Chicken"
 * Creating a signing key from a private key
 * Creating a signature from the signing key and the hashed transaction
 * Encoding the signature with Base64
-* Creating an Allium hash by with a string-tuple of the timestamp and transaction, ex;
+* Creating a "Chicken" hash by with a string-tuple of the timestamp and transaction, ex;
+tx_hash = chicken_hash(str(timestamp) + str(json.dumps(transaction), sort_keys=True))
 ```
-allium_hash = allium.compute_hash(str((timestamp, transaction)).encode('utf-8'))
-```
-* Creating a SHA256 hash of the Allium hash
 * TBD
 
 ### Transaction JSON field descriptions
